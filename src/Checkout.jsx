@@ -39,7 +39,7 @@ function Checkout({ cart, onOrderSuccess }) {
       setLoading(true);
       setError("");
 
-      await axios.post("http://localhost:5000/api/orders", {
+     await axios.post("https://storebackend-rwds.onrender.com/api/orders", {
         ...form,
         products: cart,
       });

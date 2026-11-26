@@ -94,7 +94,7 @@ function App() {
     const fetchProducts = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/products"
+         "https://storebackend-rwds.onrender.com/api/products"
         );
 
         const images = {
