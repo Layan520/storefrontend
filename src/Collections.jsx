@@ -1,26 +1,31 @@
 
 import { useNavigate } from "react-router-dom";
 
+import bracelets from "./assets/bracelets.jpg";
+import necklace from "./assets/necklace.jpg";
+import earrings from "./assets/earrings3.jpg";
+import wristwatch from "./assets/id33.jpg";
+
 const collections = [
   {
     id: "bracelets-rings",
     name: "BRACELETS & RINGS",
-    image: "/src/assets/bracelets.jpg"
+    image: bracelets
   },
   {
     id: "necklaces",
     name: "NECKLACES",
-    image: "/src/assets/necklace.jpg"
+    image: necklace
   },
   {
     id: "earrings",
     name: "EARRINGS",
-    image: "/src/assets/earrings3.jpg"
+    image: earrings
   },
   {
     id: "wristwatch",
     name: "WRISTWATCH",
-    image: "/src/assets/id33.jpg"
+    image: wristwatch
   }
 ];
 
